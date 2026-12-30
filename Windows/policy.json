@@ -1,0 +1,1 @@
+{"version":1,"zeroOrderCost":10,"paidMinCost":15,"minNetROI":6,"failures":3,"retrySeconds":60,"outageSeconds":300,"templateBudget":100,"templateHours":24,"defaultWrite":false}

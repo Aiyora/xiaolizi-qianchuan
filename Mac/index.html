@@ -1,0 +1,24 @@
+<!doctype html><html lang="zh-CN"><head><meta http-equiv="Content-Security-Policy" content="default-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'"><meta charset="utf-8"><title>小梨子 · 千川助手</title><link rel="icon" href="./icon.png"><link rel="stylesheet" href="./style.css"></head>
+<body><aside><h2><img src="./icon.png" alt="">千川助手</h2><nav id="nav"></nav></aside>
+<main><header><h1 id="title">直播投放</h1><select aria-label="选择直播间" id="rooms"></select></header>
+<div id="info"></div><div id="err" role="alert"></div>
+<section id="live"><div class="metrics" id="metrics"></div><div class="bar"><h2>追投任务</h2><button id="refresh">刷新</button><button data-go="watch">盯盘设置</button><button class="primary" data-go="account">连接千川</button></div>
+<div class="bar"><select id="type"><option>全部</option><option>调控中</option><option>已暂停</option><option>素材放量</option><option>控成本</option><option>一键起量</option></select><input id="find" placeholder="搜索名称或 ID"></div>
+<div id="tasks"></div><p>汇总仅含调控中任务，统计近三个自然日。停止盯盘后可手动暂停、恢复。</p></section>
+<section id="watch"><article><h2>开播检查 · 下播等待</h2><p>检查当前直播间，开播后查询任务。控成本只观察。此版本只输出止损建议，不会自动暂停或补投。</p><div id="rules" class="fields"></div>
+<div class="bar"><button class="primary" id="start">开始自动盯盘</button><button id="stop">停止盯盘</button><b id="next"></b></div>
+<p>请保持 Mac 唤醒并打开本页。连续失败 3 次后改为每 60 秒重查。失联时不操作广告。最小化后仍可检查，彻底退出即停止。</p></article></section>
+<section id="detail"><article><div class="bar"><input type="date" id="from"><span>至</span><input type="date" id="to"><button class="primary" id="lookup">查询千川</button></div><p>北京时间，最长 31 天。请先停止自动盯盘。</p><div id="past"></div></article></section>
+<section id="trend"><article><h2>本次运行 · 调控中任务快照</h2><p>各次均为近三天累计值，不能相加。切换直播间会清空记录。</p><div id="history"></div></article></section>
+<section id="calc"><article><h2>止损试算</h2><p>按盯盘设置中的阈值试算，不操作实际广告。</p><select id="kind"><option>素材放量</option><option>一键起量</option><option>控成本</option></select><div class="fields"><label>消耗（元）<input id="cost" type="number" min="0"></label><label>支付单数<input id="orders" type="number" min="0"></label><label>净成交（元）<input id="net" type="number" min="0"></label></div><button id="evaluate">计算</button><h2 id="decision"></h2></article></section>
+<section id="book"><article><h2>单日利润估算</h2><p>按同一时段填写。千川消耗请用直播间整体数据，不要重复扣除已包含的追投。</p><div class="fields" id="ledger"></div><button id="profit">核算</button><h2 id="total"></h2></article></section>
+<section id="log"><article><h2>本机事件</h2><p>仅记录当前会话的止损建议、接口异常和手动操作。此版本未连接群机器人。</p><div id="events"></div></article></section>
+<section id="account"><article><h2>新增授权</h2><p>密钥仅在本次运行期间保存在内存中，退出后需重新连接。只在本机输入自己的密钥。</p>
+<div class="bar"><a class="primary" href="https://open.oceanengine.com/api-key" target="_blank" rel="noopener noreferrer">申请 API Key ↗</a><button data-go="help">API Key 申请攻略</button></div>
+<label>广告主 ID（可选）<input id="accountId" placeholder="留空读取已授权账户"></label><label>千川 API Key<input autocomplete="off" type="password" id="key"></label>
+<div class="bar"><button class="primary" id="connect">验证并连接</button><button id="clear">清除本次授权</button></div><div id="accounts"></div></article></section>
+<section id="source"><article><h2>千川官方接口</h2><p id="sourceText"></p><p>密钥仅传至 api.oceanengine.com。退出软件不会暂停千川广告。</p><label>点击关闭时　<select id="closing"><option value="ask">每次询问</option><option value="min">最小化到程序坞</option><option value="quit">彻底退出</option></select></label><button id="exit">退出千川助手</button></article></section>
+<section id="help"><article><h2>操作指南 · Mac 预览版</h2><p>点击账号管理 → 申请 API Key。粘贴密钥后点「验证并连接」，再选择直播间。点击「刷新」查任务，或进入「自动盯盘」启用巡检。F1 随时查看本页。</p><div class="bar"><button class="primary" data-go="account">前往账号管理</button></div><pre id="guide"></pre></article></section>
+<footer>小梨子　/　Mac 通用预览版 0.11.3　　 北京时间</footer></main><script src="ui.js"></script></body></html>
+
+

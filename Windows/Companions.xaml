@@ -1,0 +1,17 @@
+<Viewbox xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation" IsHitTestVisible="False" Stretch="Uniform" VerticalAlignment="Bottom">
+<Canvas Width="236" Height="264">
+ <Ellipse Width="176" Height="23" Canvas.Left="30" Canvas.Top="229" Fill="#55233128"/>
+ <Path Data="M119 86 Q110 50 138 30" Stroke="#70522D" StrokeThickness="9" StrokeEndLineCap="Round"/>
+ <Path Data="M118 65 Q79 77 63 33 Q111 23 118 65" Fill="#9DC96D"/>
+ <Path Data="M120 58 Q154 8 192 39 Q164 75 120 58" Fill="#72AB60"/>
+ <Path Data="M118 75 C159 75 150 117 181 150 C226 206 177 241 118 238 C50 241 19 198 55 150 C87 114 77 75 118 75Z" Stroke="#805832" StrokeThickness="4">
+  <Path.Fill><LinearGradientBrush StartPoint="0.25,0" EndPoint="0.75,1"><GradientStop Color="#FFF6AF" Offset="0"/><GradientStop Color="#F4B54A" Offset="1"/></LinearGradientBrush></Path.Fill>
+ </Path>
+ <Path Data="M93 112 Q98 97 109 96" Stroke="#FFFCE1" StrokeThickness="9" StrokeStartLineCap="Round" StrokeEndLineCap="Round"/>
+ <Ellipse Width="11" Height="16" Canvas.Left="85" Canvas.Top="154" Fill="#3F382C"/>
+ <Ellipse Width="11" Height="16" Canvas.Left="140" Canvas.Top="154" Fill="#3F382C"/>
+ <Path Data="M106 174 Q118 189 130 174" Stroke="#50392F" StrokeThickness="4" StrokeStartLineCap="Round" StrokeEndLineCap="Round"/>
+ <Ellipse Width="21" Height="11" Canvas.Left="63" Canvas.Top="173" Fill="#E68955"/>
+ <Ellipse Width="21" Height="11" Canvas.Left="152" Canvas.Top="173" Fill="#E68955"/>
+</Canvas>
+</Viewbox>
