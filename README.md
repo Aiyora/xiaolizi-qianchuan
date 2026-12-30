@@ -1,4 +1,26 @@
-# 小梨子千川助手 0.11.3 通用版源码
+# 小梨子千川助手
+
+在一个窗口查看千川直播追投任务、设置托管规则，并通过飞书或企业微信接收投放通知和经营报表。
+
+**0.11.3** · [Windows 通用版](Windows/) · [Mac 预览版](Mac/) · [使用说明](Windows/使用说明.txt) · [API Key 申请指南](Windows/申请攻略.txt)
+
+## 直播投放
+
+![直播投放主页，展示追投任务、消耗、成交金额和支付及净 ROI](docs/images/Ops.png)
+
+> 本页图片均由 Windows 通用版生成，使用演示数据。点击图片可查看大图。
+
+| 智能托管 · 设置监控范围和止损条件 | 账号管理 · 申请 API Key 和连接直播间 |
+| --- | --- |
+| [![智能托管中心](docs/images/WatchCenter.png)](docs/images/WatchCenter.png) | [![账号管理](docs/images/Accounts.png)](docs/images/Accounts.png) |
+
+## 飞书消息卡片
+
+| 计划变动通知 | 投流日报 | 经营月报 |
+| --- | --- | --- |
+| [![计划止损通知](docs/images/alert.png)](docs/images/alert.png) | [![投流日报](docs/images/day.png)](docs/images/day.png) | [![经营月报](docs/images/month.png)](docs/images/month.png) |
+
+## 源码与构建
 
 两个独立目录均可直接修改。只含通用版代码、默认策略、美术资源、内置指南和构建脚本。个人版生成工具、授权、运行数据和编译产物未随包提供。首次使用请在账号管理中自行申请并验证 API Key。测试时不要连接真实广告账户。公开版使用梨子吉祥物。请勿将账号凭据、群机器人地址或业务数据提交到仓库。
 
